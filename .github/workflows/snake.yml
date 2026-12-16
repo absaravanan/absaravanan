@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate contribution graphics
 
 on:
   schedule:
@@ -16,6 +16,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
@@ -23,6 +27,22 @@ jobs:
           outputs: |
             dist/github-snake.svg?palette=github-dark
             dist/github-snake-light.svg?palette=github
+
+      - name: Render 30-day activity graph
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api graphql -F login="$GITHUB_REPOSITORY_OWNER" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks { contributionDays { date contributionCount } }
+                  }
+                }
+              }
+            }' | python3 .github/activity.py
 
       - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
