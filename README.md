@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Saravanan+%F0%9F%91%8B;Founding+AI+Engineer+%40+explai;LLM+Agents+%C2%B7+RAG+%C2%B7+Evals+%C2%B7+MLOps;Computer+Vision+%C2%B7+US+Patent+Holder" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Saravanan+%F0%9F%91%8B;Founding+AI+Engineer+%40+explai;LLM+Agents+%C2%B7+RAG+%C2%B7+Evals+%C2%B7+MLOps;Computer+Vision+%C2%B7+US+Patent+Holder" alt="Hi, I’m Saravanan, Founding AI Engineer at explai" />
 
 **Founding / Principal AI Engineer** — building LLM agents, production MLOps, and applied ML systems at scale.
 
@@ -15,8 +15,7 @@
 
 ## 🚀 About Me
 
-- 🧠 **Founding Engineer, AI Agents & LLM** at **explai GmbH** — LangGraph-based analytics platform with agent orchestration, memory, RAG, SQL tools, evals, and Langfuse observability
-- 🏢 Shipped to **AstraZeneca**
+- 🧠 **Founding Engineer, AI Agents & LLM** at **explai GmbH** — built and deployed a LangGraph analytics platform at **AstraZeneca**. Its agents use SQL and retrieval to answer questions about data.
 - 🏦 Previously led CV/OCR systems at **Signzy AI** for top Indian banks — **300K+ daily verifications**, **100+ production ML models**
 - 🏆 **US patent** holder · **Google AI Launchpad** · **Facebook AI Accelerator**
 - 🎓 M.Sc. Robotics Systems Engineering (AI & ML) — **RWTH Aachen University**
@@ -60,7 +59,7 @@
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=icloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_·_pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -88,7 +87,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=absaravanan&bg_color=transparent&color=808080&line=39d353&point=39d353&area=true&area_color=39d353&hide_border=true" alt="Contribution activity graph" />
+<img width="100%" src="https://raw.githubusercontent.com/absaravanan/absaravanan/refs/heads/output/activity.svg" alt="Daily GitHub contributions over the last 30 days" />
 
 </div>
 
@@ -99,7 +98,7 @@
 <details open>
 <summary><b>explai GmbH</b> — Founding Engineer, AI Agents & LLM <em>(current)</em></summary>
 <br/>
-Building a LangGraph-based analytics platform with agent orchestration, Memory, RAG, SQL tools, evals, and Langfuse observability. Deployed at AstraZeneca.
+Building a LangGraph-based analytics platform with agent orchestration, memory, RAG, SQL tools, evals, and Langfuse observability. Deployed at AstraZeneca.
 </details>
 
 <details>
@@ -131,7 +130,7 @@ Developed visual inspection and navigation algorithms for manufacturing automati
 ## 🏆 Recognition
 
 - 📰 [Featured by The Economic Times](https://economictimes.indiatimes.com/small-biz/startups/features/signzys-computer-vision-engine-can-process-3-5-million-documents-a-day-banks-are-impressed/articleshow/73025359.cms?from=mdr) for Signzy's document-classification and computer-vision engine
-- 🚀 Selected for [Google AI Launchpad 2018](https://india.googleblog.com/2018/08/meet-first-class-of-launchpad.html/)
+- 🚀 Selected for [Google AI Launchpad 2018](https://india.googleblog.com/2018/08/meet-first-class-of-launchpad.html)
 - 💡 Selected for Facebook India Innovation Accelerator 2019
 - 📜 Granted [**US Patent 11270509B2**](https://patents.google.com/patent/US11270509B2) for VR/AR-based user onboarding
 
