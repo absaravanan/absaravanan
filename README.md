@@ -83,16 +83,6 @@
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/absaravanan/absaravanan/refs/heads/output/activity.svg" alt="Daily GitHub contributions over the last 30 days" />
-
-</div>
-
----
-
 ## 🧭 Experience
 
 <details open>
